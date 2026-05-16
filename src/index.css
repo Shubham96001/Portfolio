@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --color-charcoal: #0B0F19;
+  --color-navy: #161D2F;
+  --color-indigo: #6366F1;
+  --color-snow: #F9FAFB;
+  --color-silver: #9CA3AF;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Base Styles using standard CSS to avoid linting errors */
+body {
+  background-color: var(--color-charcoal);
+  color: var(--color-snow);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(99, 102, 241, 0.3); /* indigo/30 */
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar for sleek dark mode */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background-color: var(--color-charcoal);
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-navy);
+  border: 2px solid var(--color-charcoal);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(99, 102, 241, 0.5); /* indigo/50 */
+}
