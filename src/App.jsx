@@ -10,7 +10,7 @@ import Contact from './components/Contact';
 
 function App() {
   return (
-    <div className="bg-charcoal min-h-screen font-sans selection:bg-indigo/30 selection:text-white">
+    <div className="bg-background min-h-screen font-sans selection:bg-primary/30 selection:text-white">
       <Navbar />
       <main>
         <Hero />
@@ -21,11 +21,11 @@ function App() {
         <Blog />
         <Contact />
       </main>
-      
-      <footer className="bg-navy py-8 border-t border-silver/10 text-center">
+
+      <footer className="bg-card py-8 border-t border-text-muted/10 text-center">
         <div className="container mx-auto px-6">
-          <p className="text-silver text-sm">
-            &copy; {new Date().getFullYear()} Shubham Nilesh Verma. All rights reserved.
+          <p className="text-text-muted text-sm">
+            &copy; {new Date().getFullYear()} Shubham Verma. All rights reserved.
           </p>
         </div>
       </footer>

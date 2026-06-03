@@ -31,33 +31,6 @@ const projects = [
     tech: ['Python', 'SQL', 'Data Models'],
     github: 'https://github.com/Shubham96001/farmquest-grow-united',
     image: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 4,
-    title: 'AI-Driven Smart Cap',
-    category: 'AI/Open Source',
-    description: 'Presented at the ANVESHAN 2026 Project Competition organized by IEEE PELS, IES, and Dept. of EE RBU. An assistive hardware-software optimization project designed for contextual scene interpretation.',
-    tech: ['Python', 'Deep Learning', 'Computer Vision'],
-    github: '#',
-    image: 'https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 5,
-    title: 'Decentralized Urban Policy Framework',
-    category: 'Open Source',
-    description: 'Formulated for the Prajatantra 2025 National Youth Festival (Zonal Semifinalist). Modeled an urban policy governance paradigm focusing on participatory budgeting workflows and AI-driven municipal finance layers.',
-    tech: ['Algorithmic Governance', 'Data Modeling'],
-    github: '#',
-    image: 'https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 6,
-    title: 'Apex AI Hackathon Platform',
-    category: 'Web',
-    description: "Web-based coordination and submission assessment platform designed while acting as the Student Coordinator for Antaragni's flagship hackathon events.",
-    tech: ['Web Dev', 'Database Management', 'Git'],
-    github: '#',
-    image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800'
   }
 ];
 
@@ -91,8 +64,8 @@ const Projects = () => {
                 key={category}
                 onClick={() => setActiveCategory(category)}
                 className={`px-5 py-2 rounded-full text-sm font-medium transition-all ${activeCategory === category
-                    ? 'bg-indigo text-white shadow-lg shadow-indigo/20'
-                    : 'bg-navy text-silver hover:text-snow border border-transparent hover:border-silver/20'
+                  ? 'bg-indigo text-white shadow-lg shadow-indigo/20'
+                  : 'bg-navy text-silver hover:text-snow border border-transparent hover:border-silver/20'
                   }`}
               >
                 {category}
