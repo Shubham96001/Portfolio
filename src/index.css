@@ -1,8 +1,23 @@
 @import "tailwindcss";
 
+@theme {
+  --color-charcoal: #0B0F19;
+  --color-navy: #161D2F;
+  --color-card: #131B2E;
+  --color-indigo: #6366F1;
+  --color-indigo-glow: #818CF8;
+  --color-snow: #F9FAFB;
+  --color-silver: #9CA3AF;
+  --color-primary: #6366F1;
+  --color-background: #0B0F19;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
 :root {
   --color-charcoal: #0B0F19;
   --color-navy: #161D2F;
+  --color-card: #131B2E;
   --color-indigo: #6366F1;
   --color-snow: #F9FAFB;
   --color-silver: #9CA3AF;
